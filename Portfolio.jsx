@@ -255,7 +255,7 @@ function Hero() {
                 <p className="font-mono fade-in-0" style={{ color: "var(--cyan)", fontSize: 14, letterSpacing: 4, marginBottom: 16, textTransform: "uppercase" }}>// Hello, World!</p>
                 <h1 className="font-display fade-in-1" style={{ fontSize: "clamp(42px,7vw,88px)", fontWeight: 800, lineHeight: 1.05, marginBottom: 12, letterSpacing: -2 }}>
                     Shubhanjal<br />
-                    <span className="grad-text">Jaiswal</span>
+                    <span className="grad-text">Sharma</span>
                 </h1>
                 <div className="fade-in-2" style={{ fontSize: "clamp(20px,3.5vw,38px)", fontWeight: 600, height: 52, marginBottom: 20, fontFamily: "'Syne',sans-serif" }}>
                     <span style={{ color: "var(--text)" }}>{twText}</span>
@@ -854,7 +854,7 @@ function Footer() {
                 </div>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 16 }}>
                     <p style={{ color: "var(--muted)", fontSize: 13 }}>
-                        © {new Date().getFullYear()} Shubhanjal Jaiswal. Crafted with ❤️ and lots of ☕
+                        © {new Date().getFullYear()} Shubhanjal Sharma. Crafted with ❤️ and lots of ☕
                     </p>
                     <button onClick={scrollTop} style={{
                         background: "var(--card)", border: "1px solid var(--border)", color: "var(--muted)",
